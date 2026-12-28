@@ -23,8 +23,8 @@ export const siteConfig = {
     /** Display format and E.164 format for tel: links. */
     phoneDisplay: "+91 98918 55259",
     phoneE164: "+919891855259",
-    /** Business email. Not yet provided, so the email contact method is hidden. */
-    email: null as string | null,
+    /** Business email, shown on the contact page, footer, enquiry form fallback and structured data. */
+    email: "inferrasoftware@gmail.com" as string | null,
     /** Registered or office address. Not provided; intentionally omitted. */
     address: null as string | null,
     /** Calling hours shown next to the phone number, e.g. "Mon–Fri, 10:00–19:00 IST". Hidden while null. */

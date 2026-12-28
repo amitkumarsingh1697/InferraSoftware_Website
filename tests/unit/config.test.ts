@@ -10,8 +10,11 @@ describe("site configuration", () => {
     expect(siteConfig.contact.phoneDisplay.replace(/\s/g, "")).toBe("+919891855259");
   });
 
+  it("uses the confirmed business email", () => {
+    expect(siteConfig.contact.email).toBe("inferrasoftware@gmail.com");
+  });
+
   it("does not ship placeholder contact details", () => {
-    expect(siteConfig.contact.email).toBeNull();
     expect(siteConfig.contact.address).toBeNull();
   });
 

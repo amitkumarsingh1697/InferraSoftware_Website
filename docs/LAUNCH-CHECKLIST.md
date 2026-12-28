@@ -7,9 +7,9 @@ are grouped by priority. File paths show where each answer goes.
 
 - [ ] **Domain.** Choose and buy one (candidates in `DEPLOYMENT.md`; none were
       checked for availability). Set `NEXT_PUBLIC_SITE_URL`.
-- [ ] **Business email address** for the site and for receiving enquiries,
-      e.g. on the new domain. Set `contact.email` in `src/config/site.ts` and
-      `ENQUIRY_TO_EMAIL`.
+- [x] **Business email address** for the site: `inferrasoftware@gmail.com`
+      (set as `contact.email` in `src/config/site.ts`). Also use it as
+      `ENQUIRY_TO_EMAIL` when enquiry delivery is set up.
 - [ ] **Enquiry delivery.** Create a Resend account, verify the domain, set
       `RESEND_API_KEY`, `ENQUIRY_TO_EMAIL`, `ENQUIRY_FROM_EMAIL`. Until then the
       form tells visitors to call instead.
